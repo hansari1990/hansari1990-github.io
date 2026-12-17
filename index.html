@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Stuart</title>
+  <style>
+    :root {
+      --banana-yellow: #FFE135;
+      --banana-light: #FFF8C9;
+      --denim-blue: #1D4E89;
+      --denim-dark: #13355E;
+      --text-dark: #1A1A1A;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--banana-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      padding: 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--white);
+      border: 4px solid var(--denim-blue);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 0 var(--denim-blue);
+    }
+
+    header {
+      background-color: var(--banana-yellow);
+      color: var(--text-dark);
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-bottom: 4px solid var(--denim-blue);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--denim-dark);
+    }
+
+    main {
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    section h2 {
+      font-size: 1.5rem;
+      color: var(--denim-blue);
+      margin-bottom: 0.75rem;
+      border-bottom: 3px solid var(--banana-yellow);
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+
+    .about p {
+      font-size: 1.05rem;
+    }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .skills-list li {
+      background-color: var(--banana-yellow);
+      color: var(--text-dark);
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 2px solid var(--denim-blue);
+    }
+
+    .projects-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .project-card {
+      background-color: var(--banana-light);
+      border: 2px solid var(--denim-blue);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+
+    .project-card h3 {
+      font-size: 1.2rem;
+      color: var(--denim-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .contact-links a {
+      display: inline-block;
+      background-color: var(--denim-blue);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .contact-links a:hover,
+    .contact-links a:focus {
+      background-color: var(--denim-dark);
+      transform: translateY(-2px);
+    }
+
+    @media (min-width: 600px) {
+      body {
+        padding: 2.5rem 1rem;
+      }
+
+      header {
+        padding: 3rem 2rem;
+      }
+
+      header h1 {
+        font-size: 3rem;
+      }
+
+      main {
+        padding: 2.5rem 2rem;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kevin Stuart</h1>
+      <p>Banana-powered helper and aspiring web developer</p>
+    </header>
+
+    <main>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I'm a small, cheerful helper with big goggles and an even bigger love of bananas. I enjoy working with my team, building gadgets, and trying new things, even when they go a little wrong. Now I'm learning to code so I can build my own corner of the internet.</p>
+      </section>
+
+      <section class="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills and interests</h2>
+        <ul class="skills-list">
+          <li>Teamwork</li>
+          <li>Gadget building</li>
+          <li>Banana taste-testing</li>
+          <li>Singing loudly</li>
+          <li>Learning HTML and CSS</li>
+        </ul>
+      </section>
+
+      <section class="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Banana Tracker</h3>
+            <p>A page that counts how many bananas my team eats each week.</p>
+          </article>
+          <article class="project-card">
+            <h3>Goggle Polisher 3000</h3>
+            <p>A gadget that keeps my goggles spotless (most of the time).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <div class="contact-links">
+          <a href="mailto:kevin.stuart@example.com">kevin.stuart@example.com</a>
+          <a href="#">GitHub</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
